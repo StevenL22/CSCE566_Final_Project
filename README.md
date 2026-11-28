@@ -1,4 +1,4 @@
-﻿# CSCE556_Final_Project
+﻿# CSCE566_Final_Project
  
 Problem 4: node classification on Cora and Citeseer.
 
